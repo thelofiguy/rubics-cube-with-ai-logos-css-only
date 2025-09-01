@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Pure CSS Animated Rubik&#39;s Cube</title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<!-- Background Animation Elements -->
+<div class='background-orbs'>
+  <div class='floating-orb'></div>
+  <div class='floating-orb'></div>
+  <div class='floating-orb'></div>
+  <div class='floating-orb'></div>
+  <div class='floating-orb'></div>
+</div>
+
+<div class='energy-beams'>
+  <div class='energy-beam'></div>
+  <div class='energy-beam'></div>
+  <div class='energy-beam'></div>
+</div>
+
+<div class='particle-system'>
+  <div class='particle' style='top: 10%; left: 5%; animation-delay: 0s;'></div>
+  <div class='particle' style='top: 30%; left: 15%; animation-delay: -3s;'></div>
+  <div class='particle' style='top: 50%; left: 25%; animation-delay: -6s;'></div>
+  <div class='particle' style='top: 70%; left: 35%; animation-delay: -9s;'></div>
+  <div class='particle' style='top: 90%; left: 45%; animation-delay: -12s;'></div>
+  <div class='particle' style='top: 20%; left: 55%; animation-delay: -15s;'></div>
+  <div class='particle' style='top: 40%; left: 65%; animation-delay: -18s;'></div>
+  <div class='particle' style='top: 60%; left: 75%; animation-delay: -21s;'></div>
+  <div class='particle' style='top: 80%; left: 85%; animation-delay: -24s;'></div>
+  <div class='particle' style='top: 15%; left: 95%; animation-delay: -27s;'></div>
+  <div class='particle' style='top: 35%; left: 8%; animation-delay: -30s;'></div>
+  <div class='particle' style='top: 55%; left: 18%; animation-delay: -33s;'></div>
+  <div class='particle' style='top: 75%; left: 28%; animation-delay: -36s;'></div>
+  <div class='particle' style='top: 95%; left: 38%; animation-delay: -39s;'></div>
+  <div class='particle' style='top: 25%; left: 48%; animation-delay: -42s;'></div>
+</div>
+
+<div class='geometric-patterns'>
+  <div class='geo-ring'></div>
+  <div class='geo-ring'></div>
+  <div class='geo-ring'></div>
+</div>
+
+<div class='lens-flares'>
+  <div class='lens-flare'></div>
+  <div class='lens-flare'></div>
+</div>
+
+<!-- partial:index.partial.html -->
+<div class='container'>
+  <div class='rubiks-cube'>
+    <div class='top-clone'>
+      <div class='column-face top clone-left'>
+        <div class='left-one'></div>
+        <div class='left-two'></div>
+        <div class='left-three'></div>
+      </div>
+      <div class='column-face top clone-middle'>
+        <div class='middle-one'></div>
+        <div class='middle-two'></div>
+        <div class='middle-three'></div>
+      </div>
+      <div class='column-face top clone-right'>
+        <div class='right-one'></div>
+        <div class='right-two'></div>
+        <div class='right-three'></div>
+      </div>
+    </div>
+    <div class='top-row'>
+      <div class='row-face front'>
+        <div class='front-one'></div>
+        <div class='front-two'></div>
+        <div class='front-three'></div>
+      </div>
+      <div class='row-face left'>
+        <div class='left-one'></div>
+        <div class='left-two'></div>
+        <div class='left-three'></div>
+      </div>
+      <div class='row-face back'>
+        <div class='back-one'></div>
+        <div class='back-two'></div>
+        <div class='back-three'></div>
+      </div>
+      <div class='row-face right'>
+        <div class='right-one'></div>
+        <div class='right-two'></div>
+        <div class='right-three'></div>
+      </div>
+    </div>
+    <div class='middle-row'>
+      <div class='row-face front'>
+        <div class='front-one'></div>
+        <div class='front-two'></div>
+        <div class='front-three'></div>
+      </div>
+      <div class='row-face left'>
+        <div class='left-one'></div>
+        <div class='left-two'></div>
+        <div class='left-three'></div>
+      </div>
+      <div class='row-face back'>
+        <div class='back-one'></div>
+        <div class='back-two'></div>
+        <div class='back-three'></div>
+      </div>
+      <div class='row-face right'>
+        <div class='right-one'></div>
+        <div class='right-two'></div>
+        <div class='right-three'></div>
+      </div>
+    </div>
+    <div class='bottom-row'>
+      <div class='row-face right'>
+        <div class='right-one'></div>
+        <div class='right-two'></div>
+        <div class='right-three'></div>
+      </div>
+      <div class='row-face left'>
+        <div class='left-one'></div>
+        <div class='left-two'></div>
+        <div class='left-three'></div>
+      </div>
+    </div>
+    <div class='left-column'>
+      <div class='column-face front'>
+        <div class='front-one'></div>
+        <div class='front-two'></div>
+        <div class='front-three'></div>
+      </div>
+      <div class='column-face back'>
+        <div class='back-one'></div>
+        <div class='back-two'></div>
+        <div class='back-three'></div>
+      </div>
+      <div class='column-face bottom'>
+        <div class='bottom-one'></div>
+        <div class='bottom-two'></div>
+        <div class='bottom-three'></div>
+      </div>
+    </div>
+    <div class='middle-column'>
+      <div class='column-face front'>
+        <div class='front-one'></div>
+        <div class='front-two'></div>
+        <div class='front-three'></div>
+      </div>
+      <div class='column-face top'>
+        <div class='top-one'></div>
+        <div class='top-two'></div>
+        <div class='top-three'></div>
+      </div>
+      <div class='column-face back'>
+        <div class='back-one'></div>
+        <div class='back-two'></div>
+        <div class='back-three'></div>
+      </div>
+      <div class='column-face bottom'>
+        <div class='bottom-one'></div>
+        <div class='bottom-two'></div>
+        <div class='bottom-three'></div>
+      </div>
+    </div>
+    <div class='right-column'>
+      <div class='column-face front'>
+        <div class='front-one'></div>
+        <div class='front-two'></div>
+        <div class='front-three'></div>
+      </div>
+      <div class='column-face back'>
+        <div class='back-one'></div>
+        <div class='back-two'></div>
+        <div class='back-three'></div>
+      </div>
+      <div class='column-face bottom'>
+        <div class='bottom-one'></div>
+        <div class='bottom-two'></div>
+        <div class='bottom-three'></div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- partial -->
+  
+</body>
+</html>
